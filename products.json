@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Flannel Shirt",
+    "brand": "Hollister",
+    "price": 750000,
+    "color": "light blue",
+    "size": ["S", "M", "L"],
+    "description": "Flannel shirt with a bright color, made from comfortable, high-quality flannel fabric.",
+    "condition": "new",
+    "stock": 25,
+    "availability": {
+      "online": true,
+      "offline": true
+    }
+  },
+  {
+    "name": "Chino Pants",
+    "brand": "Levi's",
+    "price": 900000,
+    "color": "beige",
+    "size": ["28", "30", "32", "34", "36"],
+    "description": "Chino pants with a bright color and simple design, made from cotton that is comfortable to wear.",
+    "condition": "new",
+    "stock": 15,
+    "availability": {
+      "online": true,
+      "offline": false
+    }
+  },
+  {
+    "name": "Sweater",
+    "brand": "Gap",
+    "price": 650000,
+    "color": "pink",
+    "size": ["S", "M", "L"],
+    "description": "High-quality sweater with a bright color and simple design, suitable for everyday activities.",
+    "condition": "new",
+    "stock": 20,
+    "availability": {
+      "online": true,
+      "offline": true
+    }
+  },
+  {
+    "name": "Sneakers",
+    "brand": "Nike",
+    "price": 1200000,
+    "color": "white",
+    "size": ["38", "39", "40", "41", "42"],
+    "description": "Sneakers with a sporty and modern design, made from high-quality synthetic materials.",
+    "condition": "new",
+    "stock": 10,
+    "availability": {
+      "online": true,
+      "offline": true
+    }
+  },
+  {
+    "name": "Backpack",
+    "brand": "Herschel",
+    "price": 1500000,
+    "color": "blue",
+    "size": ["one size"],
+    "description": "Backpack with a stylish and modern design, made from lightweight, durable polyester.",
+    "condition": "new",
+    "stock": 5,
+    "availability": {
+      "online": false,
+      "offline": true
+    }
+  },
+  {
+    "name": "Aviator Sunglasses",
+    "brand": "Ray-Ban",
+    "price": 2000000,
+    "color": "gold",
+    "size": ["one size"],
+    "description": "Aviator sunglasses with an elegant, classic design, made from high-quality metal.",
+    "condition": "new",
+    "stock": 8,
+    "availability": {
+      "online": true,
+      "offline": false
+    }
+  },
+  {
+    "name": "Swimsuit",
+    "brand": "Speedo",
+    "price": 500000,
+    "color": "navy blue",
+    "size": ["XS", "S", "M", "L", "XL"],
+    "description": "Swimsuit with a sporty, ergonomic design, made from comfortable, durable spandex.",
+    "condition": "new",
+    "stock": 12,
+    "availability": {
+      "online": true,
+      "offline": true
+    }
+  },
+  {
+    "name": "Baseball Cap",
+    "brand": "New Era",
+    "price": 350000,
+    "color": "black",
+    "size": ["one size"],
+    "description": "Baseball cap with a simple, elegant design, made from high-quality cotton.",
+    "condition": "new",
+    "stock": 18,
+    "availability": {
+      "online": true,
+      "offline": true
+    }
+  },
+  {
+    "name": "Vest",
+    "brand": "Zara",
+    "price": 850000,
+    "color": "gray",
+    "size": ["S", "M", "L"],
+    "description": "Vest with a stylish and modern design, made from comfortable, high-quality wool.",
+    "condition": "new",
+    "stock": 7,
+    "availability": {
+      "online": true,
+      "offline": false
+    }
+  },
+  {
+    "name": "Suit",
+    "brand": "Hugo Boss",
+    "price": 4500000,
+    "color": "black",
+    "size": ["40R", "42R", "44R"],
+    "description": "Suit with an elegant, classic design, made from comfortable, high-quality wool.",
+    "condition": "new",
+    "stock": 3,
+    "availability": {
+      "online": false,
+      "offline": true
+    }
+  },
+  {
+    "name": "Loafers",
+    "brand": "Gucci",
+    "price": 8000000,
+    "color": "brown",
+    "size": ["40", "41", "42", "43", "44"],
+    "description": "Loafers with a luxurious, elegant design, made from high-quality leather.",
+    "condition": "new",
+    "stock": 6,
+    "availability": {
+      "online": true,
+      "offline": false
+    }
+  }
+]

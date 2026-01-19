@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "items": [
+      {
+        "id": 1234,
+        "name": "Dress Shirt",
+        "price": 250000,
+        "quantity": 2
+      },
+      {
+        "id": 5678,
+        "name": "Jeans",
+        "price": 350000,
+        "quantity": 1
+      }
+    ],
+    "total_price": 850000
+  },
+  {
+    "id": 2,
+    "items": [
+      {
+        "id": 9876,
+        "name": "Sneakers",
+        "price": 500000,
+        "quantity": 1
+      },
+      {
+        "id": 5432,
+        "name": "Leather Jacket",
+        "price": 800000,
+        "quantity": 1
+      }
+    ],
+    "total_price": 1300000
+  },
+  {
+    "id": 3,
+    "items": [
+      {
+        "id": 2468,
+        "name": "Backpack",
+        "price": 200000,
+        "quantity": 1
+      },
+      {
+        "id": 1357,
+        "name": "Baseball Cap",
+        "price": 50000,
+        "quantity": 3
+      }
+    ],
+    "total_price": 350000
+  },
+  {
+    "id": 4,
+    "items": [
+      {
+        "id": 8642,
+        "name": "Sunglasses",
+        "price": 150000,
+        "quantity": 2
+      },
+      {
+        "id": 9753,
+        "name": "T-Shirt",
+        "price": 100000,
+        "quantity": 5
+      }
+    ],
+    "total_price": 800000
+  },
+  {
+    "id": 5,
+    "items": [
+      {
+        "id": 1111,
+        "name": "Necklace",
+        "price": 350000,
+        "quantity": 1
+      },
+      {
+        "id": 2222,
+        "name": "Bracelet",
+        "price": 250000,
+        "quantity": 2
+      },
+      {
+        "id": 3333,
+        "name": "Ring",
+        "price": 200000,
+        "quantity": 3
+      }
+    ],
+    "total_price": 1400000
+  }
+]
